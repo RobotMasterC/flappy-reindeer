@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://d1yay34qs3383"]
+
+[ext_resource type="Script" uid="uid://dg6wqqvkrgjmk" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://bgdxrfj5qa8j7" path="res://sprites/deer.png" id="2_g2els"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qgddc"]
+size = Vector2(52, 38)
+
+[node name="Player" type="CharacterBody2D" unique_id=1490195465]
+motion_mode = 1
+script = ExtResource("1_3vyb7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=913438672]
+texture_filter = 1
+texture = ExtResource("2_g2els")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1425253812]
+position = Vector2(-1, -8)
+shape = SubResource("RectangleShape2D_qgddc")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=681940742]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
